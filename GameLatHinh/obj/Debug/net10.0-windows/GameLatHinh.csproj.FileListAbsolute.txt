@@ -1,0 +1,125 @@
+C:\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.exe
+C:\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.deps.json
+C:\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.runtimeconfig.json
+C:\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.runtimeconfig.dev.json
+C:\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.dll
+C:\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.pdb
+C:\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\MainWindow.baml
+C:\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\App.g.cs
+C:\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh_MarkupCompile.cache
+C:\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.g.resources
+C:\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.GeneratedMSBuildEditorConfig.editorconfig
+C:\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.AssemblyInfoInputs.cache
+C:\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.AssemblyInfo.cs
+C:\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.csproj.CoreCompileInputs.cache
+C:\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.dll
+C:\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\refint\GameLatHinh.dll
+C:\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.pdb
+C:\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.genruntimeconfig.cache
+C:\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\ref\GameLatHinh.dll
+C:\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameLatH.4E09EC36.Up2Date
+C:\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameWindow.baml
+C:\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameWindow.g.cs
+C:\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\Sounds\BGM.wav
+C:\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh_Content.g.cs
+C:\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\Sounds\CardFlip.wav
+C:\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\Sounds\Correct.wav
+C:\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\Sounds\Lose.wav
+C:\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\Sounds\Win.wav
+C:\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\Sounds\Wrong.wav
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\Sounds\BGM.wav
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\Sounds\CardFlip.wav
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\Sounds\Correct.wav
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\Sounds\Lose.wav
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\Sounds\Win.wav
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\Sounds\Wrong.wav
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.exe
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.deps.json
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.runtimeconfig.json
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.runtimeconfig.dev.json
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.dll
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.pdb
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameWindow.baml
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\MainWindow.baml
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameWindow.g.cs
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\MainWindow.g.cs
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\App.g.cs
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh_Content.g.cs
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh_MarkupCompile.cache
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.g.resources
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.GeneratedMSBuildEditorConfig.editorconfig
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.AssemblyInfoInputs.cache
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.AssemblyInfo.cs
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.csproj.CoreCompileInputs.cache
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.dll
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\refint\GameLatHinh.dll
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.pdb
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.genruntimeconfig.cache
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\ref\GameLatHinh.dll
+C:\Đồ án LTTQ\GameLatHinh\GameLatHinh\obj\Debug\net10.0-windows\GameLatH.4E09EC36.Up2Date
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\bin\Debug\net10.0-windows\Sounds\BGM.wav
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\bin\Debug\net10.0-windows\Sounds\CardFlip.wav
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\bin\Debug\net10.0-windows\Sounds\Correct.wav
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\bin\Debug\net10.0-windows\Sounds\Lose.wav
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\bin\Debug\net10.0-windows\Sounds\Win.wav
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\bin\Debug\net10.0-windows\Sounds\Wrong.wav
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.exe
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.deps.json
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.runtimeconfig.json
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.runtimeconfig.dev.json
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.dll
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.pdb
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\obj\Debug\net10.0-windows\App.g.cs
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh_Content.g.cs
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh_MarkupCompile.cache
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.g.resources
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.GeneratedMSBuildEditorConfig.editorconfig
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.AssemblyInfoInputs.cache
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.AssemblyInfo.cs
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.csproj.CoreCompileInputs.cache
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.dll
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\obj\Debug\net10.0-windows\refint\GameLatHinh.dll
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.pdb
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.genruntimeconfig.cache
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\obj\Debug\net10.0-windows\ref\GameLatHinh.dll
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\obj\Debug\net10.0-windows\GameLatH.4E09EC36.Up2Date
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\obj\Debug\net10.0-windows\Views\MainWindow.baml
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\obj\Debug\net10.0-windows\Views\MainWindow.g.cs
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\obj\Debug\net10.0-windows\Views\GameWindow.baml
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\obj\Debug\net10.0-windows\Views\GameWindow.g.cs
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\obj\Debug\net10.0-windows\Resources\ButtonStyles.baml
+C:\Đồ án LTTQ\GameLatHinh_MVVM\GameLatHinh\obj\Debug\net10.0-windows\App.baml
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\bin\Debug\net10.0-windows\Sounds\BGM.wav
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\bin\Debug\net10.0-windows\Sounds\CardFlip.wav
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\bin\Debug\net10.0-windows\Sounds\Correct.wav
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\bin\Debug\net10.0-windows\Sounds\Lose.wav
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\bin\Debug\net10.0-windows\Sounds\Win.wav
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\bin\Debug\net10.0-windows\Sounds\Wrong.wav
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.exe
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.deps.json
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.runtimeconfig.json
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.runtimeconfig.dev.json
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.dll
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\bin\Debug\net10.0-windows\GameLatHinh.pdb
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\obj\Debug\net10.0-windows\Resources\ButtonStyles.baml
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\obj\Debug\net10.0-windows\Resources\TextStyles.baml
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\obj\Debug\net10.0-windows\Views\GameWindow.baml
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\obj\Debug\net10.0-windows\Views\MainWindow.baml
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\obj\Debug\net10.0-windows\App.baml
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\obj\Debug\net10.0-windows\Views\GameWindow.g.cs
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\obj\Debug\net10.0-windows\Views\MainWindow.g.cs
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\obj\Debug\net10.0-windows\App.g.cs
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh_Content.g.cs
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh_MarkupCompile.cache
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.g.resources
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.GeneratedMSBuildEditorConfig.editorconfig
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.AssemblyInfoInputs.cache
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.AssemblyInfo.cs
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.csproj.CoreCompileInputs.cache
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.dll
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\obj\Debug\net10.0-windows\refint\GameLatHinh.dll
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.pdb
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\obj\Debug\net10.0-windows\GameLatHinh.genruntimeconfig.cache
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\obj\Debug\net10.0-windows\ref\GameLatHinh.dll
+C:\Đồ án LTTQ\GameLatHinh_MVVM - Copy\GameLatHinh\obj\Debug\net10.0-windows\GameLatH.4E09EC36.Up2Date

@@ -1,0 +1,273 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|c:\\\u0111\u1ED3 \u00E1n lttq\\gamelathinh_mvvm - copy\\gamelathinh\\views\\gamewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|solutionrelative:gamelathinh\\views\\gamewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|c:\\\u0111\u1ED3 \u00E1n lttq\\gamelathinh_mvvm - copy\\gamelathinh\\viewmodels\\gameviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|solutionrelative:gamelathinh\\viewmodels\\gameviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|c:\\\u0111\u1ED3 \u00E1n lttq\\gamelathinh_mvvm - copy\\gamelathinh\\views\\gamewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|solutionrelative:gamelathinh\\views\\gamewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|c:\\\u0111\u1ED3 \u00E1n lttq\\gamelathinh_mvvm - copy\\gamelathinh\\resources\\textstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|solutionrelative:gamelathinh\\resources\\textstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|c:\\\u0111\u1ED3 \u00E1n lttq\\gamelathinh_mvvm - copy\\gamelathinh\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|solutionrelative:gamelathinh\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|c:\\\u0111\u1ED3 \u00E1n lttq\\gamelathinh_mvvm - copy\\gamelathinh\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|solutionrelative:gamelathinh\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|c:\\\u0111\u1ED3 \u00E1n lttq\\gamelathinh_mvvm - copy\\gamelathinh\\resources\\buttonstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|solutionrelative:gamelathinh\\resources\\buttonstyles.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|c:\\\u0111\u1ED3 \u00E1n lttq\\gamelathinh_mvvm - copy\\gamelathinh\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|solutionrelative:gamelathinh\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|c:\\\u0111\u1ED3 \u00E1n lttq\\gamelathinh_mvvm - copy\\gamelathinh\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|solutionrelative:gamelathinh\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|c:\\\u0111\u1ED3 \u00E1n lttq\\gamelathinh_mvvm - copy\\gamelathinh\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|solutionrelative:gamelathinh\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|c:\\\u0111\u1ED3 \u00E1n lttq\\gamelathinh_mvvm - copy\\gamelathinh\\viewmodels\\thebaiviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|solutionrelative:gamelathinh\\viewmodels\\thebaiviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|c:\\\u0111\u1ED3 \u00E1n lttq\\gamelathinh_mvvm - copy\\gamelathinh\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|solutionrelative:gamelathinh\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|c:\\\u0111\u1ED3 \u00E1n lttq\\gamelathinh_mvvm - copy\\gamelathinh\\models\\thebai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BA00F04B-7FCD-CE60-AE10-827769DEDC80}|GameLatHinh\\GameLatHinh.csproj|solutionrelative:gamelathinh\\models\\thebai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 548,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TextStyles.xaml",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\Resources\\TextStyles.xaml",
+              "RelativeDocumentMoniker": "GameLatHinh\\Resources\\TextStyles.xaml",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\Resources\\TextStyles.xaml",
+              "RelativeToolTip": "GameLatHinh\\Resources\\TextStyles.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-29T08:24:16.752Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GameWindow.xaml",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\Views\\GameWindow.xaml",
+              "RelativeDocumentMoniker": "GameLatHinh\\Views\\GameWindow.xaml",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\Views\\GameWindow.xaml",
+              "RelativeToolTip": "GameLatHinh\\Views\\GameWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-16T09:30:01.409Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ButtonStyles.xaml",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\Resources\\ButtonStyles.xaml",
+              "RelativeDocumentMoniker": "GameLatHinh\\Resources\\ButtonStyles.xaml",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\Resources\\ButtonStyles.xaml",
+              "RelativeToolTip": "GameLatHinh\\Resources\\ButtonStyles.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-11T07:28:41.304Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "GameLatHinh\\Views\\MainWindow.xaml",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "GameLatHinh\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-10-16T09:07:36.661Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\App.xaml",
+              "RelativeDocumentMoniker": "GameLatHinh\\App.xaml",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\App.xaml",
+              "RelativeToolTip": "GameLatHinh\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-11T07:15:04.018Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "GameLatHinh\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "GameLatHinh\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-08T08:32:36.425Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "GameLatHinh\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "GameLatHinh\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAF4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-08T08:34:26.69Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\Commands\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "GameLatHinh\\Commands\\RelayCommand.cs",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\Commands\\RelayCommand.cs",
+              "RelativeToolTip": "GameLatHinh\\Commands\\RelayCommand.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA8wBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-08T08:33:09.506Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "TheBaiViewModel.cs",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\ViewModels\\TheBaiViewModel.cs",
+              "RelativeDocumentMoniker": "GameLatHinh\\ViewModels\\TheBaiViewModel.cs",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\ViewModels\\TheBaiViewModel.cs",
+              "RelativeToolTip": "GameLatHinh\\ViewModels\\TheBaiViewModel.cs",
+              "ViewState": "AgIAADsAAAAAAAAAAAAAAFEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-08T08:45:29.355Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameViewModel.cs",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\ViewModels\\GameViewModel.cs",
+              "RelativeDocumentMoniker": "GameLatHinh\\ViewModels\\GameViewModel.cs",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\ViewModels\\GameViewModel.cs",
+              "RelativeToolTip": "GameLatHinh\\ViewModels\\GameViewModel.cs",
+              "ViewState": "AgIAAF8BAAAAAAAAAAAcwHkBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-08T08:52:35.979Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameWindow.xaml.cs",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\Views\\GameWindow.xaml.cs",
+              "RelativeDocumentMoniker": "GameLatHinh\\Views\\GameWindow.xaml.cs",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\Views\\GameWindow.xaml.cs",
+              "RelativeToolTip": "GameLatHinh\\Views\\GameWindow.xaml.cs",
+              "ViewState": "AgIAANoAAAAAAAAAAAAcwOQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T09:30:15.869Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "GameLatHinh\\Views\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "GameLatHinh\\Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAxwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T09:07:28.557Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "TheBai.cs",
+              "DocumentMoniker": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\Models\\TheBai.cs",
+              "RelativeDocumentMoniker": "GameLatHinh\\Models\\TheBai.cs",
+              "ToolTip": "C:\\\u0110\u1ED3 \u00E1n LTTQ\\GameLatHinh_MVVM - Copy\\GameLatHinh\\Models\\TheBai.cs",
+              "RelativeToolTip": "GameLatHinh\\Models\\TheBai.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T09:46:33.3Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 121,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            }
+          ]
+        },
+        {
+          "DockedHeight": 66,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

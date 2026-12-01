@@ -1,0 +1,105 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Images\Background.jpg" />
+    <None Remove="Images\Ball.png" />
+    <None Remove="Images\Bear.png" />
+    <None Remove="Images\Bee.png" />
+    <None Remove="Images\Bird.png" />
+    <None Remove="Images\Chicken.png" />
+    <None Remove="Images\Cow.png" />
+    <None Remove="Images\Dog.png" />
+    <None Remove="Images\Doll.png" />
+    <None Remove="Images\Elephant.png" />
+    <None Remove="Images\Grape.png" />
+    <None Remove="Images\Lizard.png" />
+    <None Remove="Images\Monkey.png" />
+    <None Remove="Images\Motor.png" />
+    <None Remove="Images\Pig.png" />
+    <None Remove="Images\Pineapple.png" />
+    <None Remove="Images\Question.png" />
+    <None Remove="Images\Sun.png" />
+    <None Remove="Images\Table.png" />
+    <None Remove="Images\Turtle.png" />
+    <None Remove="Sounds\BGM.wav" />
+    <None Remove="Sounds\CardFlip.wav" />
+    <None Remove="Sounds\Correct.wav" />
+    <None Remove="Sounds\Lose.wav" />
+    <None Remove="Sounds\Win.wav" />
+    <None Remove="Sounds\Wrong.wav" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="Images\Background.jpg" />
+    <Resource Include="Images\Ball.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Bear.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Bee.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Bird.png">
+      <CopyToOutputDirectory></CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Chicken.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Cow.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Dog.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Doll.png" />
+    <Resource Include="Images\Elephant.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Grape.png" />
+    <Resource Include="Images\Lizard.png" />
+    <Resource Include="Images\Monkey.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Motor.png" />
+    <Resource Include="Images\Pig.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Pineapple.png" />
+    <Resource Include="Images\Question.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Resource Include="Images\Sun.png" />
+    <Resource Include="Images\Table.png" />
+    <Resource Include="Images\Turtle.png">
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </Resource>
+    <Content Include="Sounds\BGM.wav">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Sounds\CardFlip.wav">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Sounds\Correct.wav">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Sounds\Lose.wav">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Sounds\Win.wav">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="Sounds\Wrong.wav">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+</Project>
